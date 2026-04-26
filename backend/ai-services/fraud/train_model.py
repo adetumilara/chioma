@@ -18,6 +18,8 @@ from sklearn.model_selection import train_test_split
 from xgboost import XGBClassifier
 
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "historical_fraud_data.csv"
 OUTPUT_DIR = ROOT / "model-artifacts"
